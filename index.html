@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yeh Motherfucking Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Welcome overlay: animation ke saath, phir gayab -->
+  <div id="welcome-screen">
+    <h1 id="welcome-text"></h1>
+  </div>
+
+  <!-- Asli site -->
+  <div id="site" class="hidden">
+
+    <h1>Yeh Motherfucking Website.</h1>
+
+    <p>Dekh na, itna hi kaafi hai. Baaki saari websites bakwaas font,
+    500 popup, or 10MB ki animation load karti hai sirf ek paragraph
+    dikhane ke liye. Yeh wali nahi karti. Bas seedha maal.</p>
+
+    <p>Agar tereko sundar dikhna hai to Dribbble pe jaa. Agar padhna hai
+    to yahin ruk. Simple.</p>
+
+    <h2>Kuch Kaam Ki Cheez</h2>
+    <p>Neeche ek video hai, dekh le fursat me:</p>
+    <p>
+      <a href="https://www.youtube.com/results?search_query=full+send" target="_blank" rel="noopener">
+        ▶ IS VIDEO SE ZINDAGI BADAL JAYEGI (dekh ke pachtayega nahi)
+      </a>
+    </p>
+    <p class="note">(Yeh link tu apni pasand ke actual video se badal sakta hai —
+    <code>index.html</code> me <code>href</code> waali line dhoond.)</p>
+
+    <h2>Mystery Zone</h2>
+    <p>Neeche jitne button hai, sabke peeche ek surprise chhupa hai.
+    Click karke dekh, kya milega.</p>
+
+    <div class="mystery-grid">
+      <button class="mystery-btn" data-img="images/cat-smile.jpg" data-caption="Kya Milega?">Kya Milega?</button>
+      <button class="mystery-btn" data-img="images/doraemon.jpg" data-caption="Yeh Wala Khol">Yeh Wala Khol</button>
+      <button class="mystery-btn" data-img="images/middle-finger.jpg" data-caption="Physics Ka Fund Clear Karu?">Physics Ka Fund Clear Karu?</button>
+      <button class="mystery-btn" data-img="images/saffron.jpg" data-caption="Ashirwaad Chahiye?">Ashirwaad Chahiye?</button>
+      <button class="mystery-btn" data-img="images/caveman.jpg" data-caption="Evolution Dekhna Hai?">Evolution Dekhna Hai?</button>
+      <button class="mystery-btn" data-img="images/screaming-cat.jpg" data-caption="Idhar Dekh">Idhar Dekh</button>
+      <button class="mystery-btn" data-img="images/dog.jpg" data-caption="Sab Changa Si">Sab Changa Si</button>
+    </div>
+
+    <h2>Bas Itna Hi</h2>
+    <p>Naa koi tracking, naa koi cookie popup, naa koi "subscribe to our
+    newsletter" ka natak. Bas yeh page hai, tu hai, aur upar wale button hai.</p>
+
+    <p class="footer">Made with zero fucks given &mdash; sirf timepass ke liye.</p>
+
+  </div>
+
+  <!-- Popup jo image dikhayega -->
+  <div id="modal-overlay" class="hidden">
+    <div id="modal-box">
+      <button id="modal-close">&times;</button>
+      <p id="modal-caption"></p>
+      <img id="modal-img" src="" alt="surprise">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
